@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "MozillaText";
+  src: url("@/assets/fonts/MozillaText-Regular.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@layer utilities {
+  .group-hover\/addtocart\:inline {
+    display: none;
+  }
+  .group-hover\/addtocart:hover .group-hover\/addtocart\:inline {
+    display: inline;
+  }
+}
